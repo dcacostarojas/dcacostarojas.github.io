@@ -2,4 +2,51 @@
 title: "Publications"
 ---
 
-*This section is coming soon.*
+## Peer-reviewed articles
+
+### 2025
+- Pedrero-López, L. V., Sampayo-Maldonado, S., Nabor-Vazquez, M. Y., Sánchez-Coronado, M. E., Orozco-Segovia, A., Dávila Aranda, P., Cabrera-Santos, D., Rodríguez-Arévalo, I., **Acosta-Rojas, D. C.** & Flores-Ortíz, C. M. (2025). [Effect of temperature on germination and distribution of *Pinus ayacahuite* under climate change scenarios in Mexico](https://doi.org/10.3390/f16121833). *Forests* 16(12), 1833.
+
+### 2024
+- Barczyk, M., **Acosta-Rojas, D. C.**, Espinosa, C. I., Homeier, J., Tinoco, B. A., Velescu, A., Wilcke, W., Schleuning, M. & Neuschulz, E. L. (2024). [Environmental conditions differently shape leaf, seed and seedling trait composition between and within elevations of tropical montane forests](https://doi.org/10.1111/oik.10421). *Oikos* 2024(11), e10421.
+- **Acosta-Rojas, D. C.**, Barczyk, M., Espinosa, C. I., Tinoco, B. A., Neuschulz, E. L. & Schleuning, M. (2024). [Systematic reduction in seed rain of large-seeded and endozoochorous species in pastures compared to forests of tropical mountains](https://doi.org/10.1111/avsc.12780). *Applied Vegetation Science* 27, e12780.
+- Barczyk, M., **Acosta-Rojas, D. C.**, Espinosa, C. I., Schleuning, M. & Neuschulz, E. L. (2024). [Seedling recruitment of small-seeded and large-seeded species in forests and pastures in southern Ecuador](https://doi.org/10.1016/j.baae.2024.01.005). *Basic and Applied Ecology* 75, 44–52.
+- Silveira, F. A. O., Fuzessy, L., Phartyal, S. S., Dayrell, R. L. C., Vandelook, F., Vázquez-Ramírez, J., Tavşanoğlu, C., Mehdi Abedi, S., **Acosta-Rojas, D. C.**, Chen, S. C., Cruz-Tejada, D. M., Jayasuryia, G., Ordóñez-Parra, C. A. & Saatkamp, A. (2024). [Overcoming major barriers in seed ecology research in developing countries: a call for global collaboration](https://doi.org/10.1017/S0960258523000181). *Seed Science Research* 33(3), 172–181.
+- Arango-López, R., Orozco-Llanos, V., Cruz-Tejada, D. M. & **Acosta-Rojas, D. C.** (2024). Arbolado de un bosque urbano en Cali: descripción, usos y captura de carbono. *Cespedesia* 34(94–95), 9–20.
+
+### 2023
+- **Acosta-Rojas, D. C.**, Barczyk, M., Espinosa, C. I., Farwig, N., Homeier, J., Tiede, Y., Tinoco, B. A., Velescu, A., Wilcke, W., Neuschulz, E. L. & Schleuning, M. (2023). [Abiotic factors similarly shape the distribution of fruit, seed and leaf traits in tropical fleshy-fruited tree communities](https://doi.org/10.1016/j.actao.2023.103953). *Acta Oecologica* 121, 103953.
+- Stevenson, P. R., **Acosta-Rojas, D. C.**, Cárdenas, S. & Henao-Díaz, F. (2023). [Variation in fruit and seed dimensions is better explained by dispersal system than by leaf size in a tropical rainforest](https://doi.org/10.1002/ajb2.16211). *American Journal of Botany* 110(8), e16211.
+- Barczyk, M., **Acosta-Rojas, D. C.**, Espinosa, C. I., Schleuning, M. & Neuschulz, E. L. (2023). [Biotic pressures and environmental heterogeneity shape beta-diversity of seedling communities in tropical montane forests](https://doi.org/10.1111/ecog.06538). *Ecography* e06538.
+- **Acosta-Rojas, D. C.**, Barczyk, M., Espinosa, C. I., Tinoco, B., Neuschulz, E. L. & Schleuning, M. (2023). [Climate and microhabitat shape the prevalence of endozoochory in the seed rain of tropical montane forests](https://doi.org/10.1111/btp.13195). *Biotropica* 55(2), 408–417.
+
+### 2019
+- **Acosta-Rojas, D. C.**, Jiménez-Franco, M. V., Zapata-Pérez, V. M., De la Rúa, P. & Martínez-López, V. (2019). [An integrative approach to discern the seed dispersal role of frugivorous guilds in a Mediterranean semiarid priority habitat](https://doi.org/10.7717/peerj.7609). *PeerJ* 7, e7609.
+- Fonseca, M. L., Cruz, D. M., **Acosta-Rojas, D. C.**, Páez, E. J. & Stevenson, P. R. (2019). [Influence of arthropod and fruit abundance on the dietary composition of highland Colombian woolly monkeys (*Lagothrix lagotricha lugens*)](https://doi.org/10.1159/000497239). *Folia Primatologica* 90(4), 240–257.
+
+### 2018
+- Cruz-Tejada, D. M., **Acosta-Rojas, D. C.** & Stevenson, P. R. (2018). [Are seeds able to germinate before fruit colour ripening? Evidence from six Neotropical bird-dispersed plant species](https://doi.org/10.1002/ecs2.2174). *Ecosphere* 9(6), e02174.
+
+### 2017
+- Stevenson, P. R., Cardona, L. M., **Acosta-Rojas, D. C.**, Henao-Díaz, F. & Cárdenas, S. (2017). [Diet of oilbirds (*Steatornis caripensis*) in Cueva de los Guácharos National Park (Colombia): temporal variation in fruit consumption, dispersal, and seed morphology](https://doi.org/10.58843/ornneo.v28i0.243). *Ornitología Neotropical* 28, 295–307.
+
+### 2015
+- Farji-Brener, A. G., Chinchilla, F., Umaña, M. N., Ocasio-Torres, M. E., Chauta-Mellizo, A., **Acosta-Rojas, D. C.**, Marinaro, S., de Torres Curth, M. & Amador-Vargas, S. (2015). [Branching angles reflect a trade-off between reducing trail maintenance costs or travel distances in leaf-cutting ants](https://doi.org/10.1890/14-0220.1). *Ecology* 96(2), 510–517.
+
+### 2012
+- **Acosta-Rojas, D. C.**, Muñoz, M. C., Torres, A. M. & Corredor, G. (2012). [Dieta y dispersión de semillas: ¿afecta la guacharaca colombiana (*Ortalis columbiana*) la germinación de las semillas consumidas?](https://sora.unm.edu/sites/default/files/ON%2023%283%29%20439-453.pdf) *Ornitología Neotropical* 23, 439–453.
+
+## Other knowledge transfer publications
+
+### 2025
+- Kerwer, L., Nieto, A., **Acosta-Rojas, D. C.**, Fernández-Fernández, D., et al. (2025). Guía de campo de plantas del bosque seco tropical: frutos, semillas y plántulas en la reserva Laipuna y sus cercanías. INABIO.
+
+### 2021
+- **Acosta-Rojas, D. C.**, Barczyk, M., Espinosa, C. I., Gusmán, J., Peña, J., Neuschulz, E. L., Schleuning, M. & Homeier, J. (2021). Guía de campo de plantas dispersadas por animales: frutos y semillas en el Parque Nacional Podocarpus y sus cercanías / Field guide of animal-dispersed plants: fruits and seeds in and around Podocarpus National Park. Publicación n.º 16, Serie de publicaciones del Instituto Nacional de Biodiversidad (INABIO), 116 p. Quito, Ecuador.
+
+### 2020
+- **Acosta-Rojas, D. C.**, Barczyk, M., Espinosa, C. I., Tinoco, B., Neuschulz, E. L. & Schleuning, M. (2020). Reproductive traits of fleshy-fruited plants along a tropical elevation gradient. *Tabebuia Bulletin* 8, 30–44.
+- **Acosta-Rojas, D. C.**, Barczyk, M., Neuschulz, E. L. & Schleuning, M. (2020). Seed diversity: from field sampling to identification. *Tabebuia Bulletin* 7, 17–31.
+
+### 2019
+- Barczyk, M., **Acosta-Rojas, D. C.**, Schleuning, M. & Neuschulz, E. L. (2019). Studying plant regeneration processes in Podocarpus National Park – a gift from the Andean bear. *Tabebuia Bulletin* 6, 17–21.
