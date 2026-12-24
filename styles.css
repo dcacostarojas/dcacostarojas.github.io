@@ -1,16 +1,16 @@
 /* ============================================================
    styles.css  ·  Estilos personales de Diana C. Acosta-Rojas
-   Se carga DESPUÉS del tema "flatly", por lo que estas reglas
-   tienen prioridad y personalizan el aspecto de la web.
+   Se carga DESPUÉS del tema "flatly"; estas reglas tienen
+   prioridad y personalizan el aspecto de la web.
    ============================================================ */
 
-/* 1) Tipografías (se descargan de Google Fonts) */
-@import url('https://fonts.googleapis.com/css2?family=Lora:wght@500;600&family=Source+Sans+3:wght@400;600&display=swap');
+/* 1) Tipografía: Lora para títulos y texto */
+@import url('https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap');
 
-/* 2) Tu paleta de verdes (se define una vez y se reutiliza) */
+/* 2) Color de acento (terracota) */
 :root {
-  --sage:      #7E9C86;  /* verde salvia: acentos, bordes, hover */
-  --sage-dark: #4A6B54;  /* versión más oscura y legible: enlaces */
+  --accent:      #B5651D;  /* terracota: hover y detalles */
+  --accent-dark: #8A4B15;  /* versión más oscura y legible: enlaces */
 }
 
 /* 3) Texto del cuerpo */
@@ -20,23 +20,139 @@ body {
   line-height: 1.7;
 }
 
-/* 4) Títulos con una tipografía con más carácter */
+/* 4) Títulos */
 h1, h2, h3, h4, h5 {
-  font-family: 'Lora', serif;
+  font-family: 'Source Sans 3', sans-serif;
   font-weight: 600;
 }
 
-/* 5) Enlaces del contenido con tu verde (no toca el menú superior) */
+/* 5) Enlaces del contenido en terracota */
 .main-container a {
-  color: var(--sage-dark);
+  color: var(--accent-dark);
 }
 .main-container a:hover,
 .main-container a:focus {
-  color: var(--sage);
+  color: var(--accent);
 }
 
-/* 6) Detalle: una fina línea verde salvia bajo el título principal */
+/* 6) Foto de perfil con pie de foto: flota a la derecha; en móvil ocupa todo el ancho */
+.profile-photo {
+  float: right;
+  width: 400px;
+  margin: 0.25rem 0 1rem 3rem;
+}
+.profile-photo img {
+  width: 100%;
+  display: block;
+}
+.profile-photo figcaption {
+  font-size: 1rem;
+  color: #7a6f68;
+  text-align: center;
+  margin-top: 0.5rem;
+}
+@media (max-width: 600px) {
+  .profile-photo {
+    float: none;
+    width: 100%;
+    margin: 0 0 1rem 0;
+  }
+  
+/* 7) Barra de navegación en terracota (sobrescribe el tema flatly) */
+.navbar-default {
+  background-color: #B5651D;
+  border-color: #B5651D;
+}
+.navbar-default .navbar-brand,
+.navbar-default .navbar-brand:hover,
+.navbar-default .navbar-brand:focus {
+  color: #ffffff;
+}
+.navbar-default .navbar-nav > li > a {
+  color: #f6e3d4;
+}
+.navbar-default .navbar-nav > li > a:hover,
+.navbar-default .navbar-nav > li > a:focus {
+  color: #ffffff;
+  background-color: #9c561a;
+}
+.navbar-default .navbar-nav > .active > a,
+.navbar-default .navbar-nav > .active > a:hover,
+.navbar-default .navbar-nav > .active > a:focus {
+  color: #ffffff;
+  background-color: #8a4b15;
+}
+
+/* Botón de menú en móvil */
+.navbar-default .navbar-toggle {
+  border-color: #9c561a;
+}
+.navbar-default .navbar-toggle .icon-bar {
+  background-color: #ffffff;
+}
+.navbar-default .navbar-toggle:hover,
+.navbar-default .navbar-toggle:focus {
+  background-color: #9c561a;
+}
+}
+/* 7) Barra de navegación en terracota (sobrescribe el tema flatly) */
+.navbar-default {
+  background-color: #B5651D;
+  border-color: #B5651D;
+}
+.navbar-default .navbar-brand,
+.navbar-default .navbar-brand:hover,
+.navbar-default .navbar-brand:focus {
+  color: #ffffff;
+}
+.navbar-default .navbar-nav > li > a {
+  color: #f6e3d4;
+}
+.navbar-default .navbar-nav > li > a:hover,
+.navbar-default .navbar-nav > li > a:focus {
+  color: #ffffff;
+  background-color: #9c561a;
+}
+.navbar-default .navbar-nav > .active > a,
+.navbar-default .navbar-nav > .active > a:hover,
+.navbar-default .navbar-nav > .active > a:focus {
+  color: #ffffff;
+  background-color: #8a4b15;
+}
+
+/* Botón de menú en móvil */
+.navbar-default .navbar-toggle {
+  border-color: #9c561a;
+}
+.navbar-default .navbar-toggle .icon-bar {
+  background-color: #ffffff;
+}
+.navbar-default .navbar-toggle:hover,
+.navbar-default .navbar-toggle:focus {
+  background-color: #9c561a;
+}
+
+/* Texto del contenido en tonos cálidos, para armonizar con el terracota */
+.main-container {
+  color: #3f362f;          /* texto en marrón oscuro cálido en vez de gris frío */
+}
+.main-container h1,
+.main-container h2,
+.main-container h3,
+.main-container h4,
+.main-container h5 {
+  color: #6b3f1c;          /* títulos en marrón-terracota, a juego con la barra */
+}
+
+/* Alinear el ancho del contenido con la barra (supera el 940px por defecto) */
+@media (min-width: 768px)  { .main-container.container-fluid { max-width: 750px; } }
+@media (min-width: 992px)  { .main-container.container-fluid { max-width: 970px; } }
+@media (min-width: 1200px) { .main-container.container-fluid { max-width: 1170px; } }
+
+/* Más aire: separa el título de los párrafos y los párrafos entre sí */
 .main-container h1 {
-  border-bottom: 2px solid var(--sage);
-  padding-bottom: 0.25em;
+  margin-bottom: 2.4rem;
+}
+.main-container p {
+  margin-bottom: 2.0rem;
 }
